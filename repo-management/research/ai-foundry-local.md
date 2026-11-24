@@ -46,7 +46,7 @@ Control plane = "Kubernetes inference operator" (watches CRDs and reconciles mod
 **Azure Local GPU story** (flag for operators):
 
 - AzL supports **DDA** (whole GPU to a VM) and **GPU-P** (partitioned, SR-IOV-based)
-- **AKS Arc does NOT support GPU partitions** — only DDA. Confirmed at [gpu-preparation docs](https://learn.microsoft.com/azure/azure-local/manage/gpu-preparation?view=azloc-2604)
+- **AKS Arc does NOT support GPU partitions** — only DDA. Confirmed at [gpu-preparation docs](https://learn.microsoft.com/azure/azure-local/manage/gpu-preparation?view=azloc-2611)
 - Supported NVIDIA SKUs for AKS-on-AzL (DDA): T4, A2, A16, L4, L40, L40S, RTX Pro 6000
 - **A10 and A40 are NOT supported for AKS DDA** despite being vLLM's benchmark SKU — major gotcha
 - Practical AzL hardware for Foundry Local: **NVIDIA L4 or L40S via DDA on an AKS-Arc node**. Driver = NVIDIA GPU Operator inside K8s
@@ -86,7 +86,7 @@ For Module 17 (AzL infra ops audience): focus on the infra operator scope.
 - [Reference models](https://learn.microsoft.com/azure/azure-sovereign-clouds/private/foundry-local/reference-models)
 - [Bring your own models](https://learn.microsoft.com/azure/azure-sovereign-clouds/private/foundry-local/concept-bring-your-own-models)
 - [AI workloads on Azure Local overview](https://learn.microsoft.com/azure/azure-sovereign-clouds/private/azure-local/ai-workloads-overview)
-- [Azure Local GPU preparation](https://learn.microsoft.com/azure/azure-local/manage/gpu-preparation?view=azloc-2604)
+- [Azure Local GPU preparation](https://learn.microsoft.com/azure/azure-local/manage/gpu-preparation?view=azloc-2611)
 - [Preview access request](https://aka.ms/FoundryLocalAzure_PreviewRequest)
 
 ## Doc/reality flags

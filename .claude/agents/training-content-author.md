@@ -137,7 +137,7 @@ What was accomplished in this lab and what operators can now do in their environ
 Write with authority on these topics. When you need to verify specifics, use `microsoft_docs_search` or `microsoft_docs_fetch` to ground content in official documentation.
 
 **Cluster fundamentals:**
-- Azure Local 2305+ (23H2, 2411) deployment models; hardware requirements; Network ATC host networking
+- Azure Local 23H2 through 2611 (current) deployment models; hardware requirements; Network ATC host networking
 - Azure Arc registration, extensions, Azure portal management plane
 - Cluster validation: `Test-Cluster`, `Test-AzStackHCIConnection`
 

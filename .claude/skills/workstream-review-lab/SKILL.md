@@ -24,7 +24,7 @@ Review the following Azure Local training lab for technical accuracy.
 File: {{ARGUMENTS}}
 
 Check:
-1. Are all PowerShell cmdlets and parameters correct for Azure Local 23H2/2411?
+1. Are all PowerShell cmdlets and parameters correct for the current Azure Local release (2611, 12.2611)?
 2. Are prerequisite requirements accurate (OS version, hardware, permissions)?
 3. Are expected command outputs realistic?
 4. Are any steps missing, out of order, or technically incorrect?

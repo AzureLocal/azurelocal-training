@@ -26,7 +26,7 @@ Azure IoT Operations is Microsoft's **edge-native, Arc-enabled, Kubernetes-based
 
 AIO runs as workloads on an **Arc-enabled AKS cluster on Azure Local** (AKS Arc). It is NOT a host-level service and does NOT run on the Azure Local host OS, Hyper-V directly, or as a VM extension. It is shipped as **Arc Kubernetes extensions** layered onto an Arc-connected AKS Arc cluster.
 
-Support: AKS on Azure Local is **Public preview** for AIO (validated minimum Azure Stack HCI OS 23H2 build 2411; current Azure Local 2604 supersedes this). K3s/RKE2 on Linux are GA.
+Support: AKS on Azure Local is **Public preview** for AIO (validated minimum Azure Stack HCI OS 23H2 build 2411; current Azure Local 2611 supersedes this). K3s/RKE2 on Linux are GA.
 
 ## 3. Cluster-side prerequisites
 
@@ -103,7 +103,7 @@ Cleanup: `az iot ops delete` + delete RG.
 
 ## Doc vs reality flags
 
-- AIO docs still cite "Azure Stack HCI OS, version 23H2, build 2411" as validated minimum. Azure Local 2604 supersedes — treat as validated-but-stale.
+- AIO docs still cite "Azure Stack HCI OS, version 23H2, build 2411" as validated minimum. Azure Local 2611 (current) supersedes — treat as validated-but-stale.
 - Microsoft's edge broker is sometimes called "MQ" in older blog posts; current docs/UI use "MQTT broker" only.
 - AIO on AKS-on-Azure-Local is **public preview**; Linux K3s/RKE2 is GA. Module 16 lab should set expectations accordingly.
 

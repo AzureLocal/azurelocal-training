@@ -29,10 +29,10 @@
 
 **Lab:** Enable ASR for an Arc VM. Run a test failover. Configure Azure Backup for a second VM. Restore a file. Validate RPO.
 
-IaC: Bicep templates in `labs/iac/12-bcdr/`.
+IaC: Bicep templates in `labs/iac/13-bcdr/` (planned; no templates yet).
 
 ## Related Resources
 
-- [Azure Site Recovery for Azure Local](https://learn.microsoft.com/azure-local/manage/azure-site-recovery)
-- [Azure Backup for Azure Local](https://learn.microsoft.com/azure-local/manage/azure-backup)
-- Slides: `slides/12-bcdr/` (planned)
+- [Azure Site Recovery for Azure Local](https://learn.microsoft.com/azure/azure-local/manage/azure-site-recovery)
+- [Back up Azure Local VMs with Azure Backup Server](https://learn.microsoft.com/azure/backup/back-up-azure-stack-hyperconverged-infrastructure-virtual-machines)
+- Slides: `slides/13-bcdr/` (planned)

@@ -28,10 +28,10 @@
 
 **Lab:** Configure Network ATC intents. Validate RDMA between nodes. Create a logical network and attach an Arc VM to it.
 
-IaC: Bicep templates in `labs/iac/07-core-networking/`.
+IaC: Bicep templates in `labs/iac/04-core-networking/` (planned; no templates yet).
 
 ## Related Resources
 
-- [Network ATC](https://learn.microsoft.com/azure-local/deploy/network-atc)
-- [Logical networks for Azure Local](https://learn.microsoft.com/azure-local/manage/create-logical-networks)
-- Slides: `slides/07-core-networking/` (planned)
+- [Network ATC](https://learn.microsoft.com/azure/azure-local/deploy/network-atc)
+- [Logical networks for Azure Local](https://learn.microsoft.com/azure/azure-local/manage/create-logical-networks)
+- Slides: `slides/04-core-networking/` (planned)

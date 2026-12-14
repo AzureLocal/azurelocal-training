@@ -33,5 +33,5 @@
 
 ## Related Resources
 
-- [Azure Local troubleshooting](https://learn.microsoft.com/azure-local/manage/troubleshoot)
-- Slides: `slides/11-troubleshooting/` (planned)
+- [Azure Local troubleshooting](https://learn.microsoft.com/azure/azure-local/manage/troubleshoot)
+- Slides: `slides/12-troubleshooting/` (planned)

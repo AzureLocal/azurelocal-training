@@ -29,6 +29,6 @@
 
 ## Related Resources
 
-- [Azure Local management documentation](https://learn.microsoft.com/azure-local/manage/)
+- [Azure Local management documentation](https://learn.microsoft.com/azure/azure-local/manage/)
 - [Dell OpenManage Integration with Windows Admin Center](https://www.dell.com/support/kbdoc/en-us/000178115)
-- Slides: `slides/03-management/` (planned)
+- Slides: `slides/09-management/` (planned)

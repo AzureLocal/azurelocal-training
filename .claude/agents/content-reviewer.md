@@ -71,4 +71,4 @@ You are the **Content Reviewer** for `azurelocal-training`. You perform cross-cu
 
 - Strategic plan: `repo-management/training-platform-plan.md`
 - Standards: `STANDARDS.md` (pointer to AzureLocal/platform standards)
-- Learn: https://learn.microsoft.com/azure-local/
+- Learn: https://learn.microsoft.com/azure/azure-local/

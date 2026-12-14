@@ -28,9 +28,9 @@
 
 **Lab:** Deploy Arc-managed SDN on the cluster. Configure an SLB. Attach an Arc VM and validate load balancing. Apply a microsegmentation policy.
 
-IaC: Bicep templates in `labs/iac/08-sdn/`.
+IaC: Bicep templates in `labs/iac/05-software-defined-networking/` (planned; no templates yet).
 
 ## Related Resources
 
-- [SDN on Azure Local](https://learn.microsoft.com/azure-local/concepts/software-defined-networking)
-- Slides: `slides/08-software-defined-networking/` (planned)
+- [SDN on Azure Local](https://learn.microsoft.com/azure/azure-local/concepts/software-defined-networking)
+- Slides: `slides/05-software-defined-networking/` (planned)

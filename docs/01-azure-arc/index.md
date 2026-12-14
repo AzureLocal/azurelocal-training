@@ -32,4 +32,4 @@
 
 - [Azure Arc documentation](https://learn.microsoft.com/azure/azure-arc/)
 - [Arc Resource Bridge](https://learn.microsoft.com/azure/azure-arc/resource-bridge/overview)
-- Slides: `slides/04-azure-arc/` (planned)
+- Slides: `slides/01-azure-arc/` (planned)

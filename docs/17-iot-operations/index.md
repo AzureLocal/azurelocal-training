@@ -29,7 +29,7 @@
 
 **Lab:** Deploy Azure IoT Operations on the cluster's AKS Arc instance. Configure an MQTT data flow. Simulate device data. Verify ingestion at the Azure side.
 
-IaC: Bicep templates in `labs/iac/17-iot-operations/` (planned).
+IaC: Bicep templates in `labs/iac/17-iot-operations/` (planned; no templates yet).
 
 ## Related Resources
 

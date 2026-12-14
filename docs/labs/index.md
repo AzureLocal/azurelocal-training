@@ -45,7 +45,7 @@ The student runs the provided template against their own subscription or hardwar
 
 - Templates live under [`labs/iac/`](https://github.com/AzureLocal/azurelocal-training/tree/main/labs/iac)
 - A shared base at [`labs/iac/shared/`](https://github.com/AzureLocal/azurelocal-training/tree/main/labs/iac/shared) provisions the common substrate; per-module templates layer on top
-- Each template includes a `cleanup.ps1` so resources can be destroyed when the lab ends
+- Each template is planned to include a `cleanup.ps1` so resources can be destroyed when the lab ends (none of the templates exist yet)
 
 ### Moderator-deployed (instructor-led, in-person)
 

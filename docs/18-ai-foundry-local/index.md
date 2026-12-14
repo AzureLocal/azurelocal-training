@@ -29,7 +29,7 @@
 
 **Lab:** Deploy Foundry Local on AKS Arc. Deploy a Phi-3 (or equivalent) small model. Call inference endpoint from a test app. Validate no data egress.
 
-IaC: Bicep templates in `labs/iac/18-ai-foundry-local/` (planned).
+IaC: Bicep templates in `labs/iac/18-ai-foundry-local/` (planned; no templates yet).
 
 ## Related Resources
 

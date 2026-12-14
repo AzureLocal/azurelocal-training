@@ -33,10 +33,10 @@
 
 **Lab:** Deploy an Arc VM via Portal. Deploy a second VM via Bicep. Perform live migration. Add cluster witness. Trigger a CAU cycle.
 
-IaC: Bicep templates in `labs/iac/05-compute/`.
+IaC: Bicep templates in `labs/iac/02-compute/` (planned; no templates yet).
 
 ## Related Resources
 
-- [Arc VMs on Azure Local](https://learn.microsoft.com/azure-local/manage/create-arc-virtual-machines)
+- [Arc VMs on Azure Local](https://learn.microsoft.com/azure/azure-local/manage/create-arc-virtual-machines)
 - [Cluster-Aware Updating](https://learn.microsoft.com/windows-server/failover-clustering/cluster-aware-updating)
-- Slides: `slides/05-compute/` (planned)
+- Slides: `slides/02-compute/` (planned)

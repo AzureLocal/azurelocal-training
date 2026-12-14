@@ -31,5 +31,5 @@
 ## Related Resources
 
 - [Azure Update Manager](https://learn.microsoft.com/azure/update-manager/)
-- [Update Azure Local](https://learn.microsoft.com/azure-local/update/about-updates)
-- Slides: `slides/13-day-2-operations/` (planned)
+- [Update Azure Local with Azure Update Manager](https://learn.microsoft.com/azure/azure-local/update/azure-update-manager-23h2)
+- Slides: `slides/14-day-2-operations/` (planned)

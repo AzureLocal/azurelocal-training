@@ -93,6 +93,21 @@ The curriculum is organized into 21 modules across five learning tracks: **Found
 
 ---
 
+## What exists today
+
+| Item | State in this repository |
+|---|---|
+| Module pages 00 to 20 | Outlines: objectives, topics, hands-on summary and Learn references. No lab guides or narrative lessons yet |
+| Lab guides (`docs/labs/`) | Only the environment setup page. No `lab-NN` guides |
+| IaC (`labs/iac/`) | README placeholders for Module 02, 15, 16 and the shared base. No Bicep, Terraform or PowerShell files yet |
+| Slides (`slides/`) and videos (`videos/`) | Empty folders |
+| AI tutor (`app/`) | Next.js scaffold with one chat API route; not deployed |
+| Docs site | VitePress in `docs/` |
+
+Use the module pages as a syllabus and Learn reading list today. The labs, templates and slides listed in them are planned, not available.
+
+---
+
 ## Delivery Programs
 
 Delivery programs are curated subsets of the 21 modules for specific audiences and time windows. Program agendas will be published here as they're finalized.
@@ -127,6 +142,6 @@ This training curriculum is an open-source project. Contributions are welcome â€
 
 ## Resources
 
-- [Azure Local documentation](https://learn.microsoft.com/azure-local/)
+- [Azure Local documentation](https://learn.microsoft.com/azure/azure-local/)
 - [Azure Arc documentation](https://learn.microsoft.com/azure/azure-arc/)
 - [Azure Local Implementation Guide (azurelocal.cloud)](https://azurelocal.cloud/docs/next/implementation/)

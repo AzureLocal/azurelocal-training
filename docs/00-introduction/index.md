@@ -30,5 +30,5 @@ Presentation + optional live tour of an existing Azure Local cluster in the Azur
 
 ## Related Resources
 
-- [Azure Local documentation](https://learn.microsoft.com/azure-local/)
+- [Azure Local documentation](https://learn.microsoft.com/azure/azure-local/)
 - Slides: `slides/00-introduction/` (planned)

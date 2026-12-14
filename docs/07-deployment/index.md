@@ -65,7 +65,7 @@ For SAN deployments only, between Arc Registration and Cluster Deployment:
 
 **Lab:** Deploy a cluster end-to-end via the Azure Portal path on the chosen identity model (typically AD for the standard lab). Validate cluster deployment succeeded.
 
-IaC: Bicep templates in `labs/iac/07-deployment/` (planned).
+IaC: Bicep templates in `labs/iac/07-deployment/` (planned; no templates yet).
 
 ## What this module does NOT cover
 

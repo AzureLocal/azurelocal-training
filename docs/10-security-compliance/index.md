@@ -33,10 +33,10 @@
 
 **Lab:** Enable BitLocker on a volume. Apply an Azure Policy initiative and view compliance. Configure Defender for Cloud and review recommendations. Trigger an SMI drift and remediate.
 
-IaC: Bicep + Azure Policy definitions in `labs/iac/09-security/`.
+IaC: Bicep + Azure Policy definitions in `labs/iac/10-security-compliance/` (planned; no templates yet).
 
 ## Related Resources
 
-- [Security features in Azure Local](https://learn.microsoft.com/azure-local/concepts/security-features)
-- [Azure Policy for Azure Local](https://learn.microsoft.com/azure-local/manage/policy-resource-graph)
-- Slides: `slides/09-security-compliance/` (planned)
+- [Security features in Azure Local](https://learn.microsoft.com/azure/azure-local/concepts/security-features)
+- [Azure Policy for Azure Local](https://learn.microsoft.com/azure/azure-local/manage/policy-resource-graph)
+- Slides: `slides/10-security-compliance/` (planned)

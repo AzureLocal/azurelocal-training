@@ -30,5 +30,5 @@
 
 ## Related Resources
 
-- [Azure Local system requirements](https://learn.microsoft.com/azure-local/concepts/system-requirements-23h2)
-- Slides: `slides/01-planning-sizing/` (planned)
+- [Azure Local system requirements](https://learn.microsoft.com/azure/azure-local/concepts/system-requirements-23h2)
+- Slides: `slides/06-planning-sizing/` (planned)

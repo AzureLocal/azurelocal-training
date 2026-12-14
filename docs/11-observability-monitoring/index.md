@@ -32,5 +32,5 @@
 
 ## Related Resources
 
-- [Azure Monitor for Azure Local](https://learn.microsoft.com/azure-local/manage/monitor-overview)
-- Slides: `slides/10-observability-monitoring/` (planned)
+- [Azure Monitor for Azure Local](https://learn.microsoft.com/azure/azure-local/concepts/monitoring-overview)
+- Slides: `slides/11-observability-monitoring/` (planned)

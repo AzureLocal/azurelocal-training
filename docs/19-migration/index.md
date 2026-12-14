@@ -33,4 +33,4 @@
 ## Related Resources
 
 - [Azure Migrate](https://learn.microsoft.com/azure/migrate/)
-- Slides: `slides/18-migration/` (planned)
+- Slides: `slides/19-migration/` (planned)

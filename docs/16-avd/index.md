@@ -29,9 +29,9 @@
 
 **Lab:** Deploy an AVD host pool on Azure Local. Add session hosts. Configure FSLogix. Connect a test user. Configure autoscale.
 
-IaC: Bicep templates in `labs/iac/15-avd/`.
+IaC: Bicep templates in `labs/iac/16-avd/` (planned; no templates yet).
 
 ## Related Resources
 
 - [AVD on Azure Local](https://learn.microsoft.com/azure/virtual-desktop/azure-local-overview)
-- Slides: `slides/15-avd/` (planned)
+- Slides: `slides/16-avd/` (planned)

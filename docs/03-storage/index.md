@@ -31,9 +31,9 @@
 
 **Lab:** Create a new volume with selected resiliency. Inspect cache and tier allocation. Trigger a ReSync. Monitor health and alerts.
 
-IaC: Bicep templates in `labs/iac/06-storage/`.
+IaC: Bicep templates in `labs/iac/03-storage/` (planned; no templates yet).
 
 ## Related Resources
 
 - [Storage Spaces Direct](https://learn.microsoft.com/windows-server/storage/storage-spaces/storage-spaces-direct-overview)
-- Slides: `slides/06-storage/` (planned)
+- Slides: `slides/03-storage/` (planned)

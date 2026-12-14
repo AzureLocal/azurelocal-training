@@ -30,9 +30,9 @@
 
 **Lab:** Deploy an AKS cluster. Deploy a sample app. Scale the deployment. Update the cluster.
 
-IaC: Bicep + Terraform templates in `labs/iac/14-aks/`.
+IaC: Bicep + Terraform templates in `labs/iac/15-aks/` (planned; no templates yet).
 
 ## Related Resources
 
 - [AKS on Azure Local](https://learn.microsoft.com/azure/aks/hybrid/)
-- Slides: `slides/14-aks/` (planned)
+- Slides: `slides/15-aks/` (planned)
